@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/Gare_web/static/css/main.b942f4cb.css",
+    "main.js": "/Gare_web/static/js/main.54bbf413.js",
+    "static/js/239.5e6b090a.chunk.js": "/Gare_web/static/js/239.5e6b090a.chunk.js",
+    "static/js/977.182e9e77.chunk.js": "/Gare_web/static/js/977.182e9e77.chunk.js",
+    "static/js/455.2a59acbb.chunk.js": "/Gare_web/static/js/455.2a59acbb.chunk.js",
+    "static/js/453.1f7d071a.chunk.js": "/Gare_web/static/js/453.1f7d071a.chunk.js",
+    "index.html": "/Gare_web/index.html",
+    "main.b942f4cb.css.map": "/Gare_web/static/css/main.b942f4cb.css.map",
+    "main.54bbf413.js.map": "/Gare_web/static/js/main.54bbf413.js.map",
+    "239.5e6b090a.chunk.js.map": "/Gare_web/static/js/239.5e6b090a.chunk.js.map",
+    "977.182e9e77.chunk.js.map": "/Gare_web/static/js/977.182e9e77.chunk.js.map",
+    "455.2a59acbb.chunk.js.map": "/Gare_web/static/js/455.2a59acbb.chunk.js.map",
+    "453.1f7d071a.chunk.js.map": "/Gare_web/static/js/453.1f7d071a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b942f4cb.css",
+    "static/js/main.54bbf413.js"
+  ]
+}

@@ -1,0 +1,164 @@
+/* Footer standard */
+.footer {
+  background-color: #f5f5f5; /* Fond clair pour le mode jour */
+  color: #333; /* Texte sombre pour le mode jour */
+  padding: 50px 0;
+  font-size: 14px;
+  margin-top: 40px;
+  text-align: center;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+.footer-col {
+  flex: 1;
+  margin: 10px;
+  min-width: 250px;
+}
+
+.footer-col h3 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+}
+
+.footer-col ul li a {
+  color: #333;
+  text-decoration: none;
+}
+
+.footer-col ul li a:hover {
+  color: #a020f0;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid #555;
+  margin-top: 30px;
+}
+
+.footer-bottom a {
+  color: #a020f0;
+}
+
+.footer-bottom a:hover {
+  color: #fff;
+}
+
+/* Mode Nuit uniquement pour le footer */
+.footer.dark {
+  background-color: #333; /* Fond sombre pour le mode nuit */
+  color: white; /* Texte clair pour le mode nuit */
+}
+
+.footer.dark .footer-col ul li a {
+  color: #aaa; /* Liens plus clairs en mode nuit */
+}
+
+.footer.dark .footer-col ul li a:hover {
+  color: #fff; /* Liens au survol en mode nuit */
+}
+
+.footer.dark .footer-bottom {
+  border-top: 1px solid #666; /* Bordure plus claire en mode nuit */
+}
+
+/* Bouton de bascule entre le mode nuit et jour */
+.theme-toggle {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.theme-toggle button {
+  width: 80px; /* Plus grand bouton */
+  height: 40px;
+  background-color: #ccc;
+  border-radius: 30px;
+  position: relative;
+  cursor: pointer;
+  border: none;
+  transition: 0.3s;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Animation de bascule de couleur de fond du bouton */
+.theme-toggle button.active {
+  background-color: #00aaff; /* Bleu lorsque activé */
+}
+
+/* L'icône (Soleil et Lune) */
+.theme-toggle button .icon {
+  position: absolute;
+  top: 5px;
+  width: 24px;
+  height: 24px;
+  transition: 0.3s;
+  font-size: 18px;
+}
+
+/* Icône du soleil */
+.theme-toggle button .sun-icon {
+  left: 10px;
+}
+
+/* Icône de la lune */
+.theme-toggle button .moon-icon {
+  right: 10px;
+  display: none;
+}
+
+body.dark-mode .theme-toggle button {
+  background-color: #333; /* Fond sombre en mode nuit */
+}
+
+body.dark-mode .theme-toggle button .sun-icon {
+  display: none;
+}
+
+body.dark-mode .theme-toggle button .moon-icon {
+  display: block;
+}
+
+/* Animation de "roulement" pour l'icône */
+@keyframes moveIcons {
+  0% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(20px);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+/* Applique l'animation lors du clic */
+.theme-toggle button:active .sun-icon,
+.theme-toggle button:active .moon-icon {
+  animation: moveIcons 0.3s ease-in-out;
+}
+
+.theme-toggle button:hover {
+  background-color: #a020f0; /* Fond plus sombre au survol */
+}
